@@ -7,6 +7,9 @@ date-released: 2026-12-18
 license: MIT
 repository-code: "https://github.com/Prajwal-Pratap-Yadav/certified-adaptive-asd-screening"
 abstract: "Research notebook for adaptive Q-CHAT, AQ-10, and M-CHAT-R screening analyses, including label-provenance audits, class-conditional Learn-then-Test risk control, exact-curtailment fallback, and sealed external validation."
+authors:
+  - family-names: Yadav
+    given-names: "Prajwal Pratap"
 keywords:
   - autism spectrum disorder
   - ASD screening
