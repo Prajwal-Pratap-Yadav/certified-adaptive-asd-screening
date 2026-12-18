@@ -9,7 +9,7 @@
   <img alt="Python 3.13" src="https://img.shields.io/badge/Python-3.13-3776AB?logo=python&logoColor=white">
   <img alt="Jupyter" src="https://img.shields.io/badge/Jupyter-Notebook-F37626?logo=jupyter&logoColor=white">
   <img alt="Kaggle" src="https://img.shields.io/badge/Reference%20platform-Kaggle-20BEFF?logo=kaggle&logoColor=white">
-  <img alt="Research use" src="https://img.shields.io/badge/Use-Research%20only-6B7280">
+  <img alt="MIT License" src="https://img.shields.io/badge/License-MIT-2ea44f">
 </p>
 
 [**Open the notebook**](certified_adaptive_asd_screening.ipynb) · [Dataset provenance](docs/DATA_SOURCES.md) · [Citation metadata](CITATION.cff)
@@ -247,4 +247,4 @@ A provisional <code>CITATION.cff</code> is included for repository metadata. Add
 
 ## License
 
-No <code>LICENSE</code> file is included yet. Public visibility does not itself grant permission to reuse, modify, or redistribute this code. Add a software licence only after confirming author ownership, contributor permissions, and institutional requirements. Dataset licences remain independent.
+The repository includes an **MIT License** for the software, with a 2026 copyright notice for Prajwal Pratap Yadav. The MIT License applies to the repository code and accompanying software documentation; it does **not** grant rights to redistribute the external datasets. Dataset access, attribution, and reuse remain subject to each dataset's own terms. Check [LICENSE](LICENSE) before reuse.
