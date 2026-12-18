@@ -1,17 +1,18 @@
 cff-version: 1.2.0
-message: "If you use this software, please cite it as described below."
+message: "Please cite the associated manuscript when it is publicly available. Complete authorship and publication metadata are pending."
 title: "Certified Adaptive ASD Screening"
 type: software
-authors:
-  - family-names: Yadav
-    given-names: "Prajwal Pratap"
 version: 3.0.0
 date-released: 2026-12-18
 repository-code: "https://github.com/Prajwal-Pratap-Yadav/certified-adaptive-asd-screening"
+abstract: "Research notebook for adaptive Q-CHAT, AQ-10, and M-CHAT-R screening analyses, including label-provenance audits, class-conditional Learn-then-Test risk control, exact-curtailment fallback, and sealed external validation."
 keywords:
   - autism spectrum disorder
   - ASD screening
-  - adaptive testing
-  - sequential analysis
-  - machine learning
+  - Q-CHAT
+  - AQ-10
+  - M-CHAT-R
+  - adaptive questionnaire
+  - class-conditional risk control
+  - Learn-then-Test
   - reproducible research
