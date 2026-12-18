@@ -221,3 +221,30 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+
+# Local environments and credentials
+.venv/
+venv/
+env/
+ENV/
+.env
+.env.*
+!.env.example
+
+# Locally attached datasets and generated research outputs
+data/
+datasets/
+input/
+paper_assets/
+paper_assets_full_*.zip
+ASD_paper_package_*.zip
+*.part*.zip
+run_log.txt
+cell_status.csv
+
+# Local editor and operating-system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
