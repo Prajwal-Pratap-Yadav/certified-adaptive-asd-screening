@@ -61,4 +61,4 @@ The notebook documents these handling rules:
 
 ## Separate software licensing
 
-No software licence is currently included in this repository. Dataset terms do not determine the licence for the notebook code, and a public GitHub repository is not automatically open-source licensed. A repository licence should be selected only after code ownership and contributor permissions are confirmed.
+The repository includes an MIT License for the software, with a 2026 copyright notice for Prajwal Pratap Yadav. This licence applies to the repository code and software documentation only; it does not cover the external datasets. Dataset rights remain governed by each source's own terms.
