@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as described below."
+title: "Certified Adaptive ASD Screening"
+type: software
+authors:
+  - family-names: Yadav
+    given-names: "Prajwal Pratap"
+version: 3.0.0
+date-released: 2026-12-18
+repository-code: "https://github.com/Prajwal-Pratap-Yadav/certified-adaptive-asd-screening"
+keywords:
+  - autism spectrum disorder
+  - ASD screening
+  - adaptive testing
+  - sequential analysis
+  - machine learning
+  - reproducible research
