@@ -38,6 +38,7 @@ The proposed **Calibrated Adaptive Questionnaire (CAQ)** administers items one a
 | Reference run | Kaggle, 4 CPUs, 31 GB RAM, NVIDIA Tesla T4 |
 | Reference runtime | 40.9 minutes |
 | Reference completion | 34 / 34 code cells; <code>ALL STAGES COMPLETE</code> |
+| Reference output archive | 2.34 MB, 226 files |
 | Reference result package | 2.34 MB, 226 files |
 
 The notebook was uploaded to this repository without modifying its source. Its Git blob SHA was checked against the uploaded file.
@@ -121,7 +122,7 @@ For the primary PE comparison, interpret the reported item difference in the end
 
 ### Reproducibility comparison
 
-Across 84 result tables, the Kaggle and local runs had 62 identical tables and 10 differences attributable only to floating-point noise below 1e-9. The remaining 12 differences were associated with the GPU-only FT-Transformer row, the graded-response comparator (at most 0.04 items), the shortcut audit and leakage canary (below 3e-4), and tables quoting these values.
+A second-platform run used 2 CPUs without a GPU and completed in 28.7 minutes. Across 84 result tables, the Kaggle and second-platform runs had 62 byte-identical tables and 10 differences attributable only to floating-point noise below 1e-9. The remaining 12 differences were associated with the GPU-only FT-Transformer row (five tables), the graded-response comparator (at most 0.04 items), the shortcut audit and leakage canary (AUROC differences below 3e-4), and tables quoting these values or listing the input files. The manuscript's values are those from the Kaggle reference run.
 
 The GPU affects only the FT-Transformer baseline. Without a GPU, that model is skipped and five model-comparison tables have one fewer row; the notebook states that the other analyses are unchanged.
 
